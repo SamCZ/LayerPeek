@@ -4,12 +4,12 @@ A peek at your resin printers from your iPhone or your Mac: what each one is doi
 and its live camera, with a notification (and a picture from the camera) whenever something changes.
 
 <p align="center">
-  <img src="Screenshots/iphone-overview.jpg" width="255" alt="The overview on an iPhone: two printers, each with its live camera, the file it prints and how far it is">
-  <img src="Screenshots/iphone-detail.jpg" width="255" alt="One printer's screen: camera, state, Pause and Stop, file, progress, layer and times">
-  <img src="Screenshots/iphone-notification.jpg" width="255" alt="A notification: print finished, with the file name and how long it took">
+  <img src="Screenshots/iphone-overview.jpg" width="30%" alt="The overview on an iPhone: two printers, each with its live camera, the file it prints and how far it is">
+  <img src="Screenshots/iphone-detail.jpg" width="30%" alt="One printer's screen: camera, state, Pause and Stop, file, progress, layer and times">
+  <img src="Screenshots/iphone-notification.jpg" width="30%" alt="A notification: print finished, with the file name and how long it took">
 </p>
 <p align="center">
-  <img src="Screenshots/mac-detail.png" width="770" alt="The same printer's screen in the Mac app">
+  <img src="Screenshots/mac-detail.png" width="92%" alt="The same printer's screen in the Mac app">
 </p>
 
 Layerpeek talks to the printers directly, over your own network. There is no account and no cloud, and the
