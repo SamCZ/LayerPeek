@@ -2,7 +2,7 @@ import SwiftUI
 import UIKit
 
 @main
-struct LayerpeekApp: App {
+struct LayerPeekApp: App {
     @State private var model = AppModel.shared
     @Environment(\.scenePhase) private var scenePhase
 
@@ -42,10 +42,10 @@ struct LayerpeekApp: App {
 
     #if DEBUG && !targetEnvironment(macCatalyst)
     /// For trying the look from the background without waiting for the system to grant one (the Simulator
-    /// never does): the launch argument `-Layerpeek.debugBackgroundCheck 8` makes one happen that many
+    /// never does): the launch argument `-LayerPeek.debugBackgroundCheck 8` makes one happen that many
     /// seconds after the app has left the screen. Debug builds only.
     private func debugCheckInBackground() {
-        let delay = UserDefaults.standard.double(forKey: "Layerpeek.debugBackgroundCheck")
+        let delay = UserDefaults.standard.double(forKey: "LayerPeek.debugBackgroundCheck")
         guard delay > 0 else { return }
         let application = UIApplication.shared
         var token = UIBackgroundTaskIdentifier.invalid

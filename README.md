@@ -1,4 +1,4 @@
-# Layerpeek
+# LayerPeek
 
 A peek at your resin printers from your iPhone or your Mac: what each one is doing, how far the print is,
 and its live camera, with a notification (and a picture from the camera) whenever something changes.
@@ -12,14 +12,14 @@ and its live camera, with a notification (and a picture from the camera) wheneve
   <img src="Screenshots/mac-detail.png" width="92%" alt="The same printer's screen in the Mac app">
 </p>
 
-Layerpeek talks to the printers directly, over your own network. There is no account and no cloud, and the
+LayerPeek talks to the printers directly, over your own network. There is no account and no cloud, and the
 app connects to nothing but the addresses you give it.
 
 Nearly all it does is look. The one thing it can do to a printer is pause, resume or stop a running print,
 and only when you press the button and say yes to the question that follows. It never starts a print, never
 deletes or uploads a file, and never logs in to a printer.
 
-> Layerpeek is an independent hobby project. It is not affiliated with or endorsed by ELEGOO, UniFormation
+> LayerPeek is an independent hobby project. It is not affiliated with or endorsed by ELEGOO, UniFormation
 > or CBD-Tech (ChiTu); their names are here only to say which printers it talks to. It comes without any
 > warranty (see [LICENSE](LICENSE)): a printer is a machine, so keep an eye on yours.
 
@@ -47,10 +47,10 @@ nothing can be reached.
 
 ### In the iOS Simulator
 
-Open `Layerpeek.xcodeproj`, choose a simulator, and run. Nothing to set up.
+Open `LayerPeek.xcodeproj`, choose a simulator, and run. Nothing to set up.
 
 In the Simulator the app is a process on the Mac, so the Mac's firewall applies. The GK3 Pro's camera sends
-its video as UDP packets *to* the app; if the firewall is on, macOS asks whether Layerpeek may accept
+its video as UDP packets *to* the app; if the firewall is on, macOS asks whether LayerPeek may accept
 incoming connections. Allow it, or that picture never arrives (the app says so). A real iPhone has no such
 firewall. The Jupiter 2 falls back to video inside its TCP connection and works either way.
 
@@ -66,11 +66,11 @@ Put your team's id and an identifier of your own into `Config/Local.xcconfig`. T
 phone connected and unlocked, or:
 
 ```bash
-xcodebuild -project Layerpeek.xcodeproj -scheme Layerpeek -configuration Release -destination "platform=iOS,name=<phone name>" -derivedDataPath build -allowProvisioningUpdates -allowProvisioningDeviceRegistration build
+xcodebuild -project LayerPeek.xcodeproj -scheme LayerPeek -configuration Release -destination "platform=iOS,name=<phone name>" -derivedDataPath build -allowProvisioningUpdates -allowProvisioningDeviceRegistration build
 ```
 
 ```bash
-xcrun devicectl device install app --device "<phone name>" build/Build/Products/Release-iphoneos/Layerpeek.app
+xcrun devicectl device install app --device "<phone name>" build/Build/Products/Release-iphoneos/LayerPeek.app
 ```
 
 The app runs for as long as the provisioning profile it was signed with: a year with a team of the paid
@@ -83,11 +83,11 @@ The same app runs as a Mac app, built with Mac Catalyst. With `Config/Local.xcco
 build it, quit a copy that is running, and move it into Applications:
 
 ```bash
-xcodebuild -project Layerpeek.xcodeproj -scheme Layerpeek -configuration Release -destination "platform=macOS,variant=Mac Catalyst" -derivedDataPath build build
+xcodebuild -project LayerPeek.xcodeproj -scheme LayerPeek -configuration Release -destination "platform=macOS,variant=Mac Catalyst" -derivedDataPath build build
 ```
 
 ```bash
-rm -rf /Applications/Layerpeek.app && mv build/Build/Products/Release-maccatalyst/Layerpeek.app /Applications/
+rm -rf /Applications/LayerPeek.app && mv build/Build/Products/Release-maccatalyst/LayerPeek.app /Applications/
 ```
 
 Start it from there, not from the build folder: the Mac takes notifications only from an app it can find by
@@ -133,7 +133,7 @@ notifications, brings the window back. There are no "should be finished" notific
   was quit; what changed meanwhile is told when it next looks (after waking, at its next start). To have it
   running always, add it under System Settings > General > Login Items.
 - A Focus (Do Not Disturb, Sleep, ...) keeps the banners back like any other app's: they are in Notification
-  Centre, silently, unless Layerpeek is among the apps that Focus allows.
+  Centre, silently, unless LayerPeek is among the apps that Focus allows.
 - The cameras run only while a window of the app is on screen and the screen is on, so only then does the
   app count as one of the GK3 Pro's two viewers. With the window away a notification still gets its picture:
   the camera is opened for that moment. Camera sessions are also ended before the Mac sleeps and when the app
@@ -222,7 +222,7 @@ lists every request for the print it got.
   cd PrinterKit && swift run printerprobe camera elegoo 192.168.1.51 --seconds 10 --png frame.png --trace
   ```
 
-- `Layerpeek/` is the SwiftUI app: the overview with every printer's camera, a screen per printer (with the
+- `LayerPeek/` is the SwiftUI app: the overview with every printer's camera, a screen per printer (with the
   buttons for its print), the camera on the whole screen (pinch to zoom, share a picture), and the printer
   editor. What only the Mac version does is behind `#if targetEnvironment(macCatalyst)`: in `AppModel.swift`
   ("On a Mac") and `MacEvents.swift` (sleep, wake, quitting, the window for a clicked notification).
@@ -260,18 +260,18 @@ are writing your own client for one of these printers, this is the part to read.
 
 ## Debug launch arguments
 
-In the commands below, `<identifier>` is the app's identifier: `com.example.Layerpeek` unless you set your
+In the commands below, `<identifier>` is the app's identifier: `com.example.LayerPeek` unless you set your
 own in `Config/Local.xcconfig`.
 
-Debug builds open a screen straight away with `-Layerpeek.debugScreen detail|fullscreen|editor|add`
-(and `-Layerpeek.debugPrinter 1` for the second printer), which is handy for screenshots:
+Debug builds open a screen straight away with `-LayerPeek.debugScreen detail|fullscreen|editor|add`
+(and `-LayerPeek.debugPrinter 1` for the second printer), which is handy for screenshots:
 
 ```bash
-xcrun simctl launch booted <identifier> -Layerpeek.debugScreen detail -Layerpeek.debugPrinter 1
+xcrun simctl launch booted <identifier> -LayerPeek.debugScreen detail -LayerPeek.debugPrinter 1
 ```
 
 The Simulator has no Background App Refresh. To try the look from the background there, launch with
-`-Layerpeek.debugBackgroundCheck 8`: it then happens 8 seconds after the app left the screen.
+`-LayerPeek.debugBackgroundCheck 8`: it then happens 8 seconds after the app left the screen.
 
 On a Mac, debug builds can rehearse what cannot be done at will. The argument below makes the app behave as
 if the screen went dark 10 seconds after its start and came back on at 20, the Mac went to sleep at 30 and
@@ -279,7 +279,7 @@ woke at 40, and a notification about the first printer was clicked at 50 (it is 
 the app then does to the cameras can be watched):
 
 ```bash
-open -n /Applications/Layerpeek.app --stderr /tmp/layerpeek.log --args -Layerpeek.debugMacEvents "10:NSWorkspaceScreensDidSleepNotification 20:NSWorkspaceScreensDidWakeNotification 30:NSWorkspaceWillSleepNotification 40:NSWorkspaceDidWakeNotification 50:click"
+open -n /Applications/LayerPeek.app --stderr /tmp/layerpeek.log --args -LayerPeek.debugMacEvents "10:NSWorkspaceScreensDidSleepNotification 20:NSWorkspaceScreensDidWakeNotification 30:NSWorkspaceWillSleepNotification 40:NSWorkspaceDidWakeNotification 50:click"
 ```
 
 Debug builds also say on stderr what they do about notifications and the looks from the background: a line
@@ -287,7 +287,7 @@ for every notification (with the size of its picture), every request to iOS for 
 a phone, start the app from the Mac to see them (`--` keeps the app's own arguments apart):
 
 ```bash
-xcrun devicectl device process launch --device <phone name> --console -- <identifier> -Layerpeek.debugBackgroundCheck 8
+xcrun devicectl device process launch --device <phone name> --console -- <identifier> -LayerPeek.debugBackgroundCheck 8
 ```
 
 ## Licence

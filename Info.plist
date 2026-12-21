@@ -3,14 +3,14 @@
 <plist version="1.0">
 <dict>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Layerpeek talks to the 3D printers on your network to show their state and their cameras.</string>
+	<string>LayerPeek talks to the 3D printers on your network to show their state and their cameras.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>fetch</string>
 	</array>
 	<key>BGTaskSchedulerPermittedIdentifiers</key>
 	<array>
-		<string>Layerpeek.refresh</string>
+		<string>LayerPeek.refresh</string>
 	</array>
 	<key>NSAppTransportSecurity</key>
 	<dict>

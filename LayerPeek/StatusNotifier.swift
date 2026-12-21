@@ -20,7 +20,7 @@ final class StatusNotifier: NSObject, UNUserNotificationCenterDelegate {
     private var pending: [UUID: Task<Void, Never>] = [:]
     private var asked = false
 
-    private static let storageKey = "Layerpeek.lastSeen"
+    private static let storageKey = "LayerPeek.lastSeen"
     private nonisolated static let printerKey = "printer"
 
     init(defaults: UserDefaults) {
@@ -185,7 +185,7 @@ final class StatusNotifier: NSObject, UNUserNotificationCenterDelegate {
 /// happen is the system's decision: minutes or hours apart, and not at all if the user switched them off.
 enum BackgroundRefresh {
     /// Also listed in Info.plist (BGTaskSchedulerPermittedIdentifiers).
-    static let identifier = "Layerpeek.refresh"
+    static let identifier = "LayerPeek.refresh"
 
     /// Asks for the next look. `soon`: a print is running, so there is something to wait for.
     static func schedule(soon: Bool) {
@@ -208,6 +208,6 @@ enum BackgroundRefresh {
 func debugNote(_ text: @autoclosure () -> String) {
     #if DEBUG
     let time = Date().formatted(date: .omitted, time: .standard)
-    FileHandle.standardError.write(Data("Layerpeek \(time): \(text())\n".utf8))
+    FileHandle.standardError.write(Data("LayerPeek \(time): \(text())\n".utf8))
     #endif
 }

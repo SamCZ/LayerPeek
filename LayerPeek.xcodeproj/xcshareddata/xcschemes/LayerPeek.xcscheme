@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "A1F000000000000000000008"
-               BuildableName = "Layerpeek.app"
-               BlueprintName = "Layerpeek"
-               ReferencedContainer = "container:Layerpeek.xcodeproj">
+               BuildableName = "LayerPeek.app"
+               BlueprintName = "LayerPeek"
+               ReferencedContainer = "container:LayerPeek.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -43,9 +43,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1F000000000000000000008"
-            BuildableName = "Layerpeek.app"
-            BlueprintName = "Layerpeek"
-            ReferencedContainer = "container:Layerpeek.xcodeproj">
+            BuildableName = "LayerPeek.app"
+            BlueprintName = "LayerPeek"
+            ReferencedContainer = "container:LayerPeek.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -60,9 +60,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "A1F000000000000000000008"
-            BuildableName = "Layerpeek.app"
-            BlueprintName = "Layerpeek"
-            ReferencedContainer = "container:Layerpeek.xcodeproj">
+            BuildableName = "LayerPeek.app"
+            BlueprintName = "LayerPeek"
+            ReferencedContainer = "container:LayerPeek.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

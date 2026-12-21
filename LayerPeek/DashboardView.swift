@@ -10,9 +10,9 @@ struct DashboardView: View {
 
     #if DEBUG
     /// For screenshots and checks without tapping: the launch arguments
-    /// `-Layerpeek.debugScreen detail|fullscreen|editor|add` (and `-Layerpeek.debugPrinter 1` for the
+    /// `-LayerPeek.debugScreen detail|fullscreen|editor|add` (and `-LayerPeek.debugPrinter 1` for the
     /// second printer) open that screen straight away. Debug builds only.
-    @State private var debugScreen = UserDefaults.standard.string(forKey: "Layerpeek.debugScreen")
+    @State private var debugScreen = UserDefaults.standard.string(forKey: "LayerPeek.debugScreen")
     #endif
 
     var body: some View {
@@ -81,7 +81,7 @@ struct DashboardView: View {
             if debugScreen == "add" {
                 adding = true
             } else if debugScreen != nil, path.isEmpty {
-                let index = UserDefaults.standard.integer(forKey: "Layerpeek.debugPrinter")
+                let index = UserDefaults.standard.integer(forKey: "LayerPeek.debugPrinter")
                 if model.printers.indices.contains(index) {
                     path = [model.printers[index].id]
                 }

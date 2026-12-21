@@ -10,7 +10,7 @@ public enum RTSPTransport: String, Sendable {
 public struct RTSPOptions: Sendable {
     /// The transports to ask for, in this order.
     public var transports: [RTSPTransport] = [.udp, .tcp]
-    public var userAgent = "Layerpeek/1.0"
+    public var userAgent = "LayerPeek/1.0"
     public var connectTimeout: TimeInterval = 5
     public var requestTimeout: TimeInterval = 6
     /// How long the first packet may take (a camera that was off needs seconds to start).

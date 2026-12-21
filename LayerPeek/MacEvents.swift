@@ -7,7 +7,7 @@ import UIKit
 /// Mac version tell about the printers as things happen - and leaves it to the app to hear when the Mac is
 /// about to sleep and when the app is being quit. Both end the camera sessions: the UniFormation GK3 Pro
 /// keeps a stream going for ever unless it is told to stop. (The window leaving the screen, and the screen
-/// going dark, reach the app as on an iPhone: its scene goes to the background, see `LayerpeekApp`.)
+/// going dark, reach the app as on an iPhone: its scene goes to the background, see `LayerPeekApp`.)
 @MainActor
 enum MacEvents {
     private static var observers: [NSObjectProtocol] = []
@@ -72,11 +72,11 @@ enum MacEvents {
 
     #if DEBUG
     /// For trying the above without putting the Mac to sleep or clicking anything: the launch argument
-    /// `-Layerpeek.debugMacEvents "10:NSWorkspaceScreensDidSleepNotification 20:NSWorkspaceScreensDidWakeNotification 30:click"`
+    /// `-LayerPeek.debugMacEvents "10:NSWorkspaceScreensDidSleepNotification 20:NSWorkspaceScreensDidWakeNotification 30:click"`
     /// posts those notifications that many seconds after the start; `click` stands for a click on a
     /// notification about the first printer. Debug builds only.
     private static func rehearse(in center: NotificationCenter) {
-        guard let plan = UserDefaults.standard.string(forKey: "Layerpeek.debugMacEvents") else { return }
+        guard let plan = UserDefaults.standard.string(forKey: "LayerPeek.debugMacEvents") else { return }
         for step in plan.split(separator: " ") {
             let parts = step.split(separator: ":")
             guard parts.count == 2, let delay = Double(parts[0]) else { continue }

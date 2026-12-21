@@ -11,15 +11,15 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A1F000000000000000000001 /* Layerpeek.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Layerpeek.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1F000000000000000000001 /* LayerPeek.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LayerPeek.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1F000000000000000000002 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A1F000000000000000000003 /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Signing.xcconfig; path = Config/Signing.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A1F000000000000000000004 /* Layerpeek */ = {
+		A1F000000000000000000004 /* LayerPeek */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Layerpeek;
+			path = LayerPeek;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -39,7 +39,7 @@
 		A1F000000000000000000006 = {
 			isa = PBXGroup;
 			children = (
-				A1F000000000000000000004 /* Layerpeek */,
+				A1F000000000000000000004 /* LayerPeek */,
 				A1F000000000000000000002 /* Info.plist */,
 				A1F000000000000000000003 /* Signing.xcconfig */,
 				A1F000000000000000000007 /* Products */,
@@ -49,7 +49,7 @@
 		A1F000000000000000000007 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A1F000000000000000000001 /* Layerpeek.app */,
+				A1F000000000000000000001 /* LayerPeek.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -57,9 +57,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A1F000000000000000000008 /* Layerpeek */ = {
+		A1F000000000000000000008 /* LayerPeek */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1F00000000000000000000F /* Build configuration list for PBXNativeTarget "Layerpeek" */;
+			buildConfigurationList = A1F00000000000000000000F /* Build configuration list for PBXNativeTarget "LayerPeek" */;
 			buildPhases = (
 				A1F000000000000000000009 /* Sources */,
 				A1F000000000000000000005 /* Frameworks */,
@@ -70,14 +70,14 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A1F000000000000000000004 /* Layerpeek */,
+				A1F000000000000000000004 /* LayerPeek */,
 			);
-			name = Layerpeek;
+			name = LayerPeek;
 			packageProductDependencies = (
 				A1F0000000000000000000B1 /* PrinterKit */,
 			);
-			productName = Layerpeek;
-			productReference = A1F000000000000000000001 /* Layerpeek.app */;
+			productName = LayerPeek;
+			productReference = A1F000000000000000000001 /* LayerPeek.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -95,7 +95,7 @@
 					};
 				};
 			};
-			buildConfigurationList = A1F00000000000000000000C /* Build configuration list for PBXProject "Layerpeek" */;
+			buildConfigurationList = A1F00000000000000000000C /* Build configuration list for PBXProject "LayerPeek" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -112,7 +112,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A1F000000000000000000008 /* Layerpeek */,
+				A1F000000000000000000008 /* LayerPeek */,
 			);
 		};
 /* End PBXProject section */
@@ -198,7 +198,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Layerpeek;
+				INFOPLIST_KEY_CFBundleDisplayName = LayerPeek;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -235,7 +235,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = Layerpeek;
+				INFOPLIST_KEY_CFBundleDisplayName = LayerPeek;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -262,7 +262,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A1F00000000000000000000C /* Build configuration list for PBXProject "Layerpeek" */ = {
+		A1F00000000000000000000C /* Build configuration list for PBXProject "LayerPeek" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A1F000000000000000000010 /* Debug */,
@@ -271,7 +271,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A1F00000000000000000000F /* Build configuration list for PBXNativeTarget "Layerpeek" */ = {
+		A1F00000000000000000000F /* Build configuration list for PBXNativeTarget "LayerPeek" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A1F000000000000000000012 /* Debug */,

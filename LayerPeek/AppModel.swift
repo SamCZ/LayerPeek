@@ -18,7 +18,7 @@ final class AppModel {
     @ObservationIgnored private let defaults: UserDefaults
     @ObservationIgnored private let notifier: StatusNotifier
 
-    private static let storageKey = "Layerpeek.printers"
+    private static let storageKey = "LayerPeek.printers"
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults

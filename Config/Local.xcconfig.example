@@ -4,5 +4,5 @@
 // has one too (Xcode > Settings > Accounts > your Apple ID > Personal Team).
 DEVELOPMENT_TEAM = ABCDE12345
 
-// Any identifier that is yours, like com.yourname.Layerpeek.
-APP_BUNDLE_ID = com.yourname.Layerpeek
+// Any identifier that is yours, like com.yourname.LayerPeek.
+APP_BUNDLE_ID = com.yourname.LayerPeek
