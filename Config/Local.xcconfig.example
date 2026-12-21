@@ -1,0 +1,8 @@
+// Copy this file to Local.xcconfig and fill in your own values.
+
+// Your team's id: ten characters, shown at developer.apple.com under Membership details. A free Apple ID
+// has one too (Xcode > Settings > Accounts > your Apple ID > Personal Team).
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Any identifier that is yours, like com.yourname.Layerpeek.
+APP_BUNDLE_ID = com.yourname.Layerpeek

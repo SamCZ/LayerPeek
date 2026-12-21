@@ -1,0 +1,10 @@
+// Signing details, kept out of the project file so that nobody's developer team ends up in git.
+//
+// To run on an iPhone, or to build the Mac app, copy Local.xcconfig.example to Local.xcconfig (in this
+// folder) and put your own values there. Local.xcconfig is not in git. The Simulator needs none of this.
+
+// The app's identifier. It has to be one of your own: Apple registers each identifier to one team.
+// (The Mac version gets ".mac" added to it.)
+APP_BUNDLE_ID = com.example.Layerpeek
+
+#include? "Local.xcconfig"

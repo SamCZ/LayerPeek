@@ -1,0 +1,13 @@
+.build/
+build/
+DerivedData/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# A picture saved by `printerprobe camera ... --png frame.png`
+frame.png
+
+# Your own signing details (see Config/Local.xcconfig.example)
+Config/Local.xcconfig
